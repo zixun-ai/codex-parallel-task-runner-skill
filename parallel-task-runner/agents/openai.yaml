@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parallel Task Runner"
+  short_description: "Plan, delegate, and verify complex tasks in parallel"
+  default_prompt: "Use $parallel-task-runner to turn this request into parallel workstreams and deliver a verified final result."

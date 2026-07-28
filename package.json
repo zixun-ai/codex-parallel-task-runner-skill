@@ -1,0 +1,36 @@
+{
+  "name": "codex-parallel-task-runner-skill",
+  "version": "0.1.0",
+  "description": "A Codex skill for planning, delegating, integrating, and verifying complex parallel tasks.",
+  "license": "MIT",
+  "author": "Zixun",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zixun-ai/codex-parallel-task-runner-skill.git"
+  },
+  "homepage": "https://github.com/zixun-ai/codex-parallel-task-runner-skill#readme",
+  "bugs": {
+    "url": "https://github.com/zixun-ai/codex-parallel-task-runner-skill/issues"
+  },
+  "bin": {
+    "codex-parallel-task-runner-skill": "scripts/install.js"
+  },
+  "files": [
+    "parallel-task-runner",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "parallel",
+    "agents",
+    "goals",
+    "orchestration",
+    "verification"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
