@@ -89,14 +89,22 @@ function main() {
   }
 
   fs.mkdirSync(skillsDir, { recursive: true });
+  const replaced = fs.existsSync(destination);
   fs.rmSync(destination, { recursive: true, force: true });
   copyDirectory(source, destination);
 
-  console.log("Installed parallel-task-runner skill.");
+  const forClaude = destination.split(path.sep).includes(".claude");
+
+  console.log(`${replaced ? "Updated" : "Installed"} parallel-task-runner skill.`);
   console.log(`Location: ${destination}`);
   console.log("");
-  console.log("Restart Codex, then run:");
-  console.log("  Use $parallel-task-runner to solve this task with parallel workstreams: ...");
+  if (forClaude) {
+    console.log("Restart Claude Code, then ask:");
+    console.log("  Use the parallel-task-runner skill to solve this task with parallel workstreams: ...");
+  } else {
+    console.log("Restart Codex, then run:");
+    console.log("  Use $parallel-task-runner to solve this task with parallel workstreams: ...");
+  }
 }
 
 try {
